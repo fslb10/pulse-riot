@@ -1,0 +1,11 @@
+node_modules/
+tests/shots/
+archive/
+preview/
+assets/*.png
+assets/prompts.txt
+Gameplay.mp4
+Pulse Riot.html
+UPGRADE.md
+.env
+.env.*

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover" />
+    <meta name="theme-color" content="#06161f" />
+    <title>Pulse Riot 4.0</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff5926' d='M13 1H29L17 13H26L5 32L13 17H3Z'/%3E%3C/svg%3E"
+    />
+    <style>
+      /*styles*/
+    </style>
+  </head>
+  <body>
+    <div id="back"></div>
+    <canvas id="scene"></canvas><canvas id="fx"></canvas>
+    <div id="hud" hidden>
+      <div id="perf" hidden></div>
+      <div class="mission">
+        <div id="wave"></div>
+        <div><b id="room"></b><span id="score"></span></div>
+      </div>
+      <div id="boss" hidden><b></b><i></i></div>
+      <div id="vitals">
+        <div class="face"></div>
+        <div id="bars"></div>
+      </div>
+      <div id="gear"></div>
+      <div id="hint"></div>
+      <div id="touch">
+        <div class="stick" id="move"><i></i></div>
+        <div class="stick" id="look"><i></i></div>
+      </div>
+    </div>
+    <main id="menu">
+      <svg viewBox="-25 0 600 231" role="img" aria-label="Pulse Riot" id="logo">
+        <defs>
+          <mask id="wear">
+            <rect x="-25" width="600" height="231" fill="white" />
+            <path fill="black" id="grit" />
+          </mask>
+        </defs>
+        <g mask="url(#wear)">
+          <g transform="translate(64 3) skewX(-13)" fill="#f4f7f4" fill-rule="evenodd">
+            <path d="M0 0H85L99 14V62L82 79H35V109H0ZM35 26V53H63V26Z" />
+            <path d="M106 0H142V80H170V0H206V92L188 109H121L106 94Z" />
+            <path d="M214 0H250V80H301V109H214Z" />
+            <path d="M324 0H406V27H343V41H388L404 57V92L387 109H308V81H369V68H325L308 51V16Z" />
+            <path d="M412 0H507L480 27H448V41H492V67H448V81H504L477 109H412Z" />
+            <path d="M-1 6H-33L-1 15V22H-49L-1 33ZM-1 71H-21L-1 78Z" />
+            <g fill="#ff5722" transform="translate(0 115)">
+              <path d="M0 0H89L104 15V57L88 73L108 109H66L50 77H37V109H0ZM37 26V51H67V26Z" />
+              <path d="M113 0H150V109H113Z" />
+              <path d="M175 0H251L267 16V92L250 109H175L158 92V17ZM195 28V81H230V28Z" />
+              <path d="M274 0H378V29H345V109H307V29H274Z" />
+              <path d="M388 0H420L388 109H356ZM430 0H456L424 109H398ZM466 0H486L454 109H434Z" />
+              <path d="M0 20H-42L0 30ZM0 38H-29L0 44ZM0 90H-21L0 96Z" />
+            </g>
+          </g>
+        </g>
+      </svg>
+      <div id="actions">
+        <button class="primary" data-go="start">
+          <span data-ico="fast"></span>Start run<kbd>Enter</kbd>
+        </button>
+        <button data-go="missions"><span data-ico="top"></span><span id="missionLabel"></span><span data-ico="right"></span></button>
+        <button data-go="loadout">
+          <span data-ico="user"></span>Operatives
+          <div id="portraits"></div>
+        </button>
+        <button data-go="controls"><span data-ico="pad"></span>How to play</button>
+      </div>
+    </main>
+    <div id="record"><span data-ico="cup"></span>Best score<b></b></div>
+    <div id="tools">
+      <button id="view" data-go="camera" title="Switch view (V)"></button
+      ><button data-go="sound" title="Mute (M)"></button
+      ><button data-go="settings" title="Settings"><span data-ico="settings"></span></button
+      ><button data-go="full" title="Fullscreen"><span data-ico="full"></span></button
+      ><button data-go="pause" title="Pause (Esc)"><span data-ico="pause"></span></button>
+    </div>
+    <div id="modal" hidden></div>
+    <script>
+      /*main*/
+    </script>
+  </body>
+</html>
